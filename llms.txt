@@ -1,0 +1,19 @@
+# 자전거 선택 가이드 SEO/GEO 정보
+
+## 사이트 주제
+로드·MTB·하이브리드 등 자전거 유형별 특징과 자신에게 맞는 자전거를 고르는 기준을 정리합니다. 예산별 추천과 구매 전 확인 사항을 안내합니다.
+
+## 주요 경로
+- / : 홈
+- /posts/ : 전체 글 목록
+- /categories/ : 카테고리별 글
+- /tags/ : 태그별 글
+
+## sitemap
+- /sitemap.xml : 전체 글 URL 및 수정일
+- /index.xml : RSS 피드
+
+## SEO/GEO 메타
+- 홈: WebSite + Organization JSON-LD, meta description, og:image 폴백
+- 개별 글: Article + BreadcrumbList JSON-LD
+- 기본 대표 이미지: /og-default.jpg
